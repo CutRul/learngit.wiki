@@ -9,7 +9,7 @@ funciton showPeace();
 <span>peace</span>
 ```
 `行内代码`
-<span style="color:skyblue">天蓝蓝</span>
+<font color=skyblue>天蓝蓝</font>
 ### Peace
 ![Peace](https://avatars1.githubusercontent.com/u/43560731?s=460&v=4)
 
